@@ -20,3 +20,10 @@ College students often face challenges with:
 - **Anonymous Issue Reporting:** Structured form to report safety concerns cleanly.
 - **Scam & Phishing Check:** Quick awareness tips to verify suspicious links and messages.
 - **Mobile-First UI:** Designed to work smoothly on phones and tablets.
+# 12-Week Implementation Roadmap
+
+- **Weeks 1–2:** User research, campus pain-point survey, and problem framing.
+- **Weeks 3–4:** Wireframing, stakeholder mapping, and Design Thinking documentation.
+- **Weeks 5–8:** Building core HTML/CSS/JS prototype and emergency contact directory.
+- **Weeks 9–10:** Usability testing with classmates and UI/accessibility improvements.
+- **Weeks 11–12:** Final presentation, documentation, and GitHub showcase.
