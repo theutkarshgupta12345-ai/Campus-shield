@@ -39,3 +39,8 @@ College students often face challenges with:
 - **Design Approach:** Mobile-first, Design Thinking framework
 - **Documentation:** Markdown
 - **Version Control:** GitHub
+# User Personas
+
+- **First-Year Hosteler/PG Student:** Needs quick access to verified local & campus emergency contacts.
+- **Class Representative (CR):** Helps circulate verified notices and guide classmates on reporting issues.
+- **Faculty / Admin Coordinator:** Benefits from structured, clear issue reports instead of scattered messages.
