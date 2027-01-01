@@ -1,3 +1,12 @@
+{
+  "category": "Emergency Contacts Template",
+  "contacts": [
+    { "service": "National Emergency", "number": "112" },
+    { "service": "Cyber Crime Helpline", "number": "1930" },
+    { "service": "Women Helpline", "number": "1090" },
+    { "service": "Ambulance", "number": "108" }
+  ]
+}
 # Student Safety & Digital Hygiene Guide
 
 - Never share OTPs, passwords, or college portal credentials.
