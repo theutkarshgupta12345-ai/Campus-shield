@@ -1,3 +1,9 @@
+# Student Safety & Digital Hygiene Guide
+
+- Never share OTPs, passwords, or college portal credentials.
+- Verify scholarship, placement, and event links from official college channels only.
+- Save emergency security and medical desk numbers on speed dial.
+- Report suspicious messages or campus hazards immediately to the concerned authority.
 # Campus-shield
 # CampusShield
 
