@@ -53,3 +53,12 @@ College students often face challenges with:
 - **First-Year Hosteler/PG Student:** Needs quick access to verified local & campus emergency contacts.
 - **Class Representative (CR):** Helps circulate verified notices and guide classmates on reporting issues.
 - **Faculty / Admin Coordinator:** Benefits from structured, clear issue reports instead of scattered messages.
+{
+  "category": "Emergency Contacts Template",
+  "contacts": [
+    { "service": "National Emergency", "number": "112" },
+    { "service": "Cyber Crime Helpline", "number": "1930" },
+    { "service": "Women Helpline", "number": "1090" },
+    { "service": "Ambulance", "number": "108" }
+  ]
+}
