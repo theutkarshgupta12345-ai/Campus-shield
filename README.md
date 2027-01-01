@@ -27,3 +27,9 @@ College students often face challenges with:
 - **Weeks 5–8:** Building core HTML/CSS/JS prototype and emergency contact directory.
 - **Weeks 9–10:** Usability testing with classmates and UI/accessibility improvements.
 - **Weeks 11–12:** Final presentation, documentation, and GitHub showcase.
+# Tech Stack
+
+- **Frontend:** HTML, CSS, JavaScript
+- **Design Approach:** Mobile-first, Design Thinking framework
+- **Documentation:** Markdown
+- **Version Control:** GitHub
