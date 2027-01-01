@@ -62,3 +62,11 @@ College students often face challenges with:
     { "service": "Ambulance", "number": "108" }
   ]
 }
+# Contributing
+
+Suggestions to improve student safety features and documentation are welcome.
+
+1. Fork this repository.
+2. Create a new branch for your update.
+3. Commit your changes with a clear message.
+4. Open a Pull Request describing your improvement.
