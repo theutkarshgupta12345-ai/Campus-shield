@@ -14,3 +14,9 @@ College students often face challenges with:
 1. Finding verified emergency contacts and campus helpline numbers quickly.
 2. Reporting safety, bullying, or infrastructure issues without hesitation.
 3. Identifying online scams, phishing links, and fake notices circulated in student groups.
+# Core Features
+
+- **Emergency Hub:** One-tap access to campus security, medical help, and anti-ragging contacts.
+- **Anonymous Issue Reporting:** Structured form to report safety concerns cleanly.
+- **Scam & Phishing Check:** Quick awareness tips to verify suspicious links and messages.
+- **Mobile-First UI:** Designed to work smoothly on phones and tablets.
